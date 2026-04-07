@@ -1,0 +1,48 @@
+@import "tailwindcss";
+@import 'leaflet/dist/leaflet.css';
+
+@theme {
+  /* Brand Colors */
+  --color-primary: #2563EB;
+  --color-primary-dark: #1D4ED8;
+  --color-primary-light: #1877F2;
+  
+  /* Accent Colors */
+  --color-gold: #D4A017;
+  --color-success: #13AD1A;
+  --color-error: #EF4444;
+  
+  /* Text Colors */
+  --color-text-dark: #0A1220;
+  --color-text-primary: #000000;
+  --color-text-secondary: #64748B;
+  --color-text-muted: #94A3B8;
+  --color-text-placeholder: #A1ACC3;
+  
+  /* Background Colors */
+  --color-bg-white: #FFFFFF;
+  --color-bg-light: #F8FAFC;
+  --color-bg-subtle: #F5F5F5;
+  
+  /* Legacy */
+  --color-midnight: #0f172a;
+  --color-luxury-gold: #D4A017;
+  --color-luxury-silver: #C0C0C0;
+  
+  --font-display: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+/* Custom styles */
+body {
+  margin: 0;
+  font-family: var(--font-display);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color: #FFFFFF;
+  color: #000000;
+}
+
+#root {
+  width: 100%;
+  height: 100vh;
+}
